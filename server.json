@@ -1,0 +1,23 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.arabybot/arabybot",
+  "title": "ArabyBot",
+  "description": "Run your ArabyBot account from your AI assistant: WhatsApp, Instagram, Messenger, store, AI agents.",
+  "version": "1.0.0",
+  "websiteUrl": "https://arabybot.com/claude-chatgpt?lang=en",
+  "icons": [
+    {
+      "src": "https://arabybot.com/assets/img/favicon.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://app.arabybot.com/mcp"
+    }
+  ]
+}
