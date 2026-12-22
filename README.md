@@ -71,6 +71,8 @@ In Claude Code:
 /plugin install arabybot@arabybot-skills
 ```
 
+In Gemini CLI: `gemini extensions install https://github.com/arabybot/arabybot-mcp`
+
 In other apps: `npx skills add arabybot/arabybot-mcp`
 
 ## Support
