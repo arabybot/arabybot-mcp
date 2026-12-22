@@ -1,8 +1,7 @@
 {
-  "$schema": "https://agent-plugins.org/schemas/1.1.0/plugin.schema.json",
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "arabybot",
   "version": "1.0.0",
-  "displayName": "ArabyBot",
   "description": "Write WhatsApp Business templates that Meta approves, in Arabic or English, and send WhatsApp messages and one-time codes from your own code.",
   "author": {
     "name": "ArabyBot",
@@ -12,8 +11,6 @@
   "homepage": "https://arabybot.com/developers?lang=en",
   "repository": "https://github.com/arabybot/arabybot-mcp",
   "license": "MIT",
-  "privacyPolicyUrl": "https://arabybot.com/privacy?lang=en",
-  "termsOfServiceUrl": "https://arabybot.com/terms?lang=en",
   "keywords": [
     "whatsapp",
     "whatsapp-business-api",
