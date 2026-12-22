@@ -19,12 +19,12 @@ Keep every key in an environment variable on the server. Never put one in a brow
 
 ## 2. Pick the package
 
-| Language | Install |
+| Language | Official package |
 |---|---|
-| Node.js 18 or newer | `npm install @arabybot/sdk` |
-| Python | `pip install arabybot` |
-| PHP | `composer require arabybot/arabybot-php` |
-| n8n | the community node `n8n-nodes-arabybot` |
+| Node.js 18 or newer | [`@arabybot/sdk`](https://www.npmjs.com/package/@arabybot/sdk) on npm |
+| Python 3.8 or newer | [`arabybot`](https://pypi.org/project/arabybot/) on PyPI |
+| PHP | [`arabybot/arabybot-php`](https://packagist.org/packages/arabybot/arabybot-php) on Packagist |
+| n8n | the community node [`n8n-nodes-arabybot`](https://www.npmjs.com/package/n8n-nodes-arabybot) |
 | Anything else | HTTPS to `https://app.arabybot.com/api/v1` with `Authorization: Bearer abk_…` |
 
 ## 3. Send a template
