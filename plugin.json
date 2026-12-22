@@ -20,5 +20,21 @@
     "notifications",
     "ecommerce",
     "customer-support"
-  ]
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "ArabyBot",
+        "shortDescription": "WhatsApp templates and messages",
+        "longDescription": "Two WhatsApp Business skills: write a message template that follows Meta's rules, in Arabic or English, and send notifications and one-time codes from your own code through the ArabyBot API, a paid service. Writing templates needs no account.",
+        "developerName": "ArabyBot",
+        "category": "Developer Tools",
+        "websiteURL": "https://arabybot.com/developers?lang=en",
+        "privacyPolicyURL": "https://arabybot.com/privacy?lang=en",
+        "termsOfServiceURL": "https://arabybot.com/terms?lang=en",
+        "composerIcon": "./assets/logo.png",
+        "logo": "./assets/logo.png"
+      }
+    }
+  }
 }
