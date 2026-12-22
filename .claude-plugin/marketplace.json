@@ -1,0 +1,35 @@
+{
+  "name": "arabybot-skills",
+  "owner": {
+    "name": "ArabyBot",
+    "email": "support@arabybot.com"
+  },
+  "metadata": {
+    "description": "WhatsApp skills from ArabyBot, the Arabic-first business messaging platform."
+  },
+  "plugins": [
+    {
+      "name": "arabybot",
+      "source": "./",
+      "description": "Write WhatsApp Business templates that Meta approves, in Arabic or English, and send WhatsApp messages and one-time codes from your own code.",
+      "version": "1.0.0",
+      "author": {
+        "name": "ArabyBot"
+      },
+      "homepage": "https://arabybot.com/developers?lang=en",
+      "repository": "https://github.com/arabybot/arabybot-mcp",
+      "license": "MIT",
+      "category": "productivity",
+      "keywords": [
+        "whatsapp",
+        "whatsapp-business-api",
+        "whatsapp-templates",
+        "otp",
+        "arabic",
+        "notifications",
+        "ecommerce",
+        "customer-support"
+      ]
+    }
+  ]
+}

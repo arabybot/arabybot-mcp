@@ -2,7 +2,7 @@
 
 Run your [ArabyBot](https://arabybot.com/?lang=en) account from an AI assistant. Ask in the chat for what you usually do in the ArabyBot dashboard — a new WhatsApp template, a broadcast, a conversation flow, comment replies, a product in the store, or following up orders — and it runs in your own account, as you.
 
-ArabyBot hosts the server. This repository holds its documentation and registry entry only; there is nothing to install or run.
+ArabyBot hosts the server. This repository holds its documentation, its registry entry and two [WhatsApp skills](#skills).
 
 | | |
 | --- | --- |
@@ -55,6 +55,24 @@ Paying and changing the plan, connecting a Facebook page, an Instagram account, 
 
 [Privacy policy](https://arabybot.com/privacy?lang=en) · [Terms](https://arabybot.com/terms?lang=en) · [Developer APIs](https://arabybot.com/developers?lang=en)
 
+## Skills
+
+Two skills for any AI app that reads [Agent Skills](https://agentskills.io/). They need no connection to ArabyBot, and the first works with any WhatsApp Business API provider.
+
+| Skill | What it is for |
+| --- | --- |
+| [write-whatsapp-template](skills/write-whatsapp-template/SKILL.md) | A template Meta approves the first time: category, variables, samples and buttons, in Arabic or English |
+| [send-whatsapp-from-your-code](skills/send-whatsapp-from-your-code/SKILL.md) | Order messages, reminders and one-time codes from Node.js, Python, PHP or n8n, without sending twice |
+
+In Claude Code:
+
+```
+/plugin marketplace add arabybot/arabybot-mcp
+/plugin install arabybot@arabybot-skills
+```
+
+In other apps: `npx skills add arabybot/arabybot-mcp`
+
 ## Support
 
 support@arabybot.com
@@ -71,4 +89,4 @@ support@arabybot.com
 
 ## License
 
-The documentation in this repository is under the [MIT License](LICENSE). The ArabyBot service itself is governed by its [terms](https://arabybot.com/terms?lang=en).
+The documentation and skills in this repository are under the [MIT License](LICENSE). The ArabyBot service itself is governed by its [terms](https://arabybot.com/terms?lang=en).

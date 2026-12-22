@@ -1,0 +1,24 @@
+{
+  "name": "arabybot",
+  "version": "1.0.0",
+  "description": "Write WhatsApp Business templates that Meta approves, in Arabic or English, and send WhatsApp messages and one-time codes from your own code.",
+  "author": {
+    "name": "ArabyBot",
+    "email": "support@arabybot.com",
+    "url": "https://arabybot.com/?lang=en"
+  },
+  "homepage": "https://arabybot.com/developers?lang=en",
+  "repository": "https://github.com/arabybot/arabybot-mcp",
+  "license": "MIT",
+  "keywords": [
+    "whatsapp",
+    "whatsapp-business-api",
+    "whatsapp-templates",
+    "otp",
+    "arabic",
+    "notifications",
+    "ecommerce",
+    "customer-support"
+  ],
+  "logo": "assets/logo.png"
+}
