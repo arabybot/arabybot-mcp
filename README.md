@@ -73,6 +73,8 @@ In Claude Code:
 
 In Gemini CLI: `gemini extensions install https://github.com/arabybot/arabybot-mcp`
 
+In OpenCode: copy the folders inside [skills](skills) to `~/.config/opencode/skills/`
+
 In other apps: `npx skills add arabybot/arabybot-mcp`
 
 ## Support
