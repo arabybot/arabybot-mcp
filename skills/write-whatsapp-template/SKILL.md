@@ -1,6 +1,6 @@
 ---
 name: write-whatsapp-template
-description: Write a WhatsApp Business message template that Meta approves the first time, in Arabic or English, with the right category, variables, samples and buttons. Use when someone needs an order confirmation, shipping update, payment reminder, appointment reminder, abandoned cart, offer or one-time code message on WhatsApp, when a template was rejected, or when a utility template was moved to marketing. Works with any WhatsApp Business API provider.
+description: Write a WhatsApp Business message template that follows Meta's rules, in Arabic or English, with the right category, variables, samples and buttons. Use when someone needs an order confirmation, shipping update, payment reminder, appointment reminder, abandoned cart, offer or one-time code message on WhatsApp, when a template was rejected, or when a utility template was moved to marketing. Works with any WhatsApp Business API provider.
 ---
 
 # Write a WhatsApp template
