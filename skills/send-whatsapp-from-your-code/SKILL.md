@@ -34,7 +34,8 @@ Outside the 24 hours after the customer's last message, only an approved templat
 ```js
 import ArabyBot from '@arabybot/sdk';
 
-const arabybot = new ArabyBot({ sendKey: process.env.ARABYBOT_SEND_KEY });
+// a placeholder: keep the real key in your server's settings, never in the code or in the chat
+const arabybot = new ArabyBot({ sendKey: 'YOUR_SEND_KEY' });
 
 const sent = await arabybot.whatsapp.sendTemplate({
   to: '966501234567',              // country code first, digits only
