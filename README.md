@@ -5,32 +5,25 @@ Two skills that help an assistant with WhatsApp Business, in Arabic and English.
 | Skill | What it is for |
 | --- | --- |
 | [write-whatsapp-template](skills/write-whatsapp-template/SKILL.md) | A message template that follows Meta's rules: the right category, variables, samples and buttons. It also explains why a template was refused. Works with any WhatsApp Business API provider |
-| [send-whatsapp-from-your-code](skills/send-whatsapp-from-your-code/SKILL.md) | Order messages, reminders and one-time codes from Node.js, Python, PHP or n8n, without sending twice. For developers who use the ArabyBot API |
+| [answer-arab-customers](skills/answer-arab-customers/SKILL.md) | A reply to a customer's message in the customer's own dialect: Egyptian, Gulf, Levantine, Iraqi, Maghrebi, standard Arabic or English. For shops, clinics and anyone who answers customers by hand |
 
 ## Try it
 
 - "Write a WhatsApp template in Egyptian Arabic that confirms a cash-on-delivery order, with a button to confirm and one to cancel."
 - "Meta moved my shipping template to marketing. Here is the text: what is wrong with it?"
-- "Add WhatsApp verification codes to the sign-up form of this Node.js app."
+- "A customer from Riyadh wrote: وين طلبي؟ صار له أسبوع. The order leaves today. Write the answer."
 
 ## What the plugin runs and sends
 
-- It installs no program, runs no script and connects to no server. It is text that the assistant reads.
-- It collects nothing and keeps nothing.
-- Writing templates needs no account. The code from the second skill runs on your own server and needs an ArabyBot account and a key, which stays in your server's environment and never goes into the chat.
+- It installs nothing, runs no script and connects to no server. It is text that the assistant reads.
+- It collects nothing, keeps nothing and sends no message. You copy the text and send it yourself.
+- It needs no account and no key.
 
-ArabyBot is a paid service: [plans and prices](https://arabybot.com/pricing?lang=en) · [privacy policy](https://arabybot.com/privacy?lang=en) · [terms](https://arabybot.com/terms?lang=en) · [developer documentation](https://arabybot.com/developers?lang=en). Meta decides on every template, and charges for template messages by the recipient's country.
+ArabyBot, the company behind it, is a paid service: [plans and prices](https://arabybot.com/pricing?lang=en) · [privacy policy](https://arabybot.com/privacy?lang=en) · [terms](https://arabybot.com/terms?lang=en) · [developer documentation](https://arabybot.com/developers?lang=en). Meta decides on every template, and charges for template messages by the recipient's country.
 
-## Install
+## Where it works
 
-In Claude Code this repository is also a plugin marketplace:
-
-```
-/plugin marketplace add arabybot/arabybot-mcp
-/plugin install arabybot@arabybot-skills
-```
-
-In other apps, copy the folders inside [skills](skills) to the skills folder of the app.
+In any app that reads Agent Skills. The two folders inside [skills](skills) are all there is.
 
 ## Help
 
@@ -43,7 +36,7 @@ Write to support@arabybot.com or open an [issue](https://github.com/arabybot/ara
 مهارتين لأي مساعد ذكي بيقرا Agent Skills، ومن غير أي ربط أو تسجيل:
 
 - **كتابة قالب واتساب** ماشي على قواعد ميتا: النوع الصح، والمتغيرات، والأمثلة، والأزرار. وبتقولك القالب اترفض ليه.
-- **إرسال واتساب من الكود بتاعك**: رسايل الطلبات والتذكير وأكواد التأكيد، من غير ما الرسالة تتبعت مرتين. ودي للمبرمجين اللي عندهم حساب عربي بوت.
+- **الرد على العملاء بلهجتهم**: مصري، وخليجي، وشامي، وعراقي، ومغاربي، وفصحى. الصق رسالة العميل وهيكتبلك الرد، وانت اللي بتبعته.
 
 ## License
 

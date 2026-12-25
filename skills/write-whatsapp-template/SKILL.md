@@ -91,4 +91,4 @@ Change the text and send it again. Sending the same text under a new name gets t
 - Try it on your own phone. Check the link, and how it looks in the notification.
 - Start a campaign with a small group. If people block the number, its quality rating falls and WhatsApp lowers how many it may reach.
 
-Made by [ArabyBot](https://arabybot.com/?lang=en), a WhatsApp Business platform for Arab companies. Templates can be written and sent for approval from its dashboard. To send them from your own system, see the skill `send-whatsapp-from-your-code`.
+Made by [ArabyBot](https://arabybot.com/?lang=en), a WhatsApp Business platform for Arab companies.
