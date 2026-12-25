@@ -12,7 +12,7 @@
       "name": "arabybot",
       "source": "./",
       "description": "Write WhatsApp Business templates that follow Meta's rules, in Arabic or English, and add WhatsApp messages and one-time codes to your own code.",
-      "version": "1.1.3",
+      "version": "1.1.4",
       "author": {
         "name": "ArabyBot"
       },
