@@ -23,20 +23,14 @@ ArabyBot is a paid service: [plans and prices](https://arabybot.com/pricing?lang
 
 ## Install
 
-In Claude Code:
+In Claude Code this repository is also a plugin marketplace:
 
 ```
 /plugin marketplace add arabybot/arabybot-mcp
 /plugin install arabybot@arabybot-skills
 ```
 
-In Gemini CLI: `gemini extensions install https://github.com/arabybot/arabybot-mcp`
-
-In other apps, copy the folders inside [skills](skills) to the skills folder of the app. For OpenCode that is `~/.config/opencode/skills/`.
-
-## Managing an ArabyBot account from an assistant
-
-That is a separate connector, which the ArabyBot team opens on an account on request. Its address, its limits and how to connect are in [CONNECTOR.md](CONNECTOR.md). This plugin does not include it and does not need it.
+In other apps, copy the folders inside [skills](skills) to the skills folder of the app.
 
 ## Help
 
@@ -50,8 +44,6 @@ Write to support@arabybot.com or open an [issue](https://github.com/arabybot/ara
 
 - **كتابة قالب واتساب** ماشي على قواعد ميتا: النوع الصح، والمتغيرات، والأمثلة، والأزرار. وبتقولك القالب اترفض ليه.
 - **إرسال واتساب من الكود بتاعك**: رسايل الطلبات والتذكير وأكواد التأكيد، من غير ما الرسالة تتبعت مرتين. ودي للمبرمجين اللي عندهم حساب عربي بوت.
-
-موصل إدارة الحساب منفصل عنهم، وبيتفتح بطلب من فريق عربي بوت. الشرح: https://arabybot.com/claude-chatgpt
 
 ## License
 
